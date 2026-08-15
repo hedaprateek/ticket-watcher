@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { font-family: 'Inter', system-ui, sans-serif; }
+  input, select, textarea {
+    @apply outline-none;
+  }
+}
+
+@layer components {
+  .input-base {
+    @apply w-full bg-rail-800 border border-rail-700 text-white rounded-lg px-4 py-3
+           placeholder-rail-400 focus:border-rail-400 focus:ring-1 focus:ring-rail-400
+           transition-colors text-sm;
+  }
+  .btn-primary {
+    @apply bg-rail-500 hover:bg-rail-400 text-white font-medium px-5 py-2.5 rounded-lg
+           transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm;
+  }
+  .btn-ghost {
+    @apply bg-transparent hover:bg-rail-800 text-rail-300 hover:text-white
+           border border-rail-700 font-medium px-4 py-2 rounded-lg transition-colors text-sm;
+  }
+  .card {
+    @apply bg-rail-800 border border-rail-700 rounded-xl p-5;
+  }
+  .badge-green  { @apply inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded-full bg-emerald-900/40 text-emerald-400 border border-emerald-700/40; }
+  .badge-amber  { @apply inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded-full bg-amber-900/40  text-amber-400  border border-amber-700/40; }
+  .badge-red    { @apply inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded-full bg-red-900/40    text-red-400    border border-red-700/40; }
+  .badge-blue   { @apply inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded-full bg-rail-700/60   text-rail-300   border border-rail-700/40; }
+}
